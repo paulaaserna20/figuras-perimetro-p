@@ -1,0 +1,12 @@
+.img-figura {
+  max-width: 220px;
+  width: 100%;
+  margin: 12px auto;
+}
+
+ion-img::part(image) {
+  width: 100%;
+  height: 180px;      /* controla el alto visible */
+  object-fit: contain; /* mantiene proporción sin recortar */
+  display: block;
+}
